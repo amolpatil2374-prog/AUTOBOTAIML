@@ -726,3 +726,6 @@ SUMMARY
 2026-12-15 19:30:53,434 [ERROR] candles_CRUDEOILM_2026-09-13: failed to read — APIError: [429]: Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute per user' of service 'sheets.googleapis.com' for consumer 'project_number:88658062969'.. Will retry next run.
 2026-12-15 19:30:53,452 [ERROR] candles_NIFTY_2026-09-13: failed to read — APIError: [429]: Quota exceeded for quota metric 'Read requests' and limit 'Read requests per minute per user' of service 'sheets.googleapis.com' for consumer 'project_number:88658062969'.. Will retry next run.
 2026-12-15 19:30:53,453 [INFO] === Sync run complete: 0 new rows total ===
+2026-12-16 14:08:51,338 [INFO] === Sync run starting ===
+2026-12-16 14:09:11,859 [INFO] Found 76 matching tabs.
+2026-12-16 14:10:05,126 [INFO] === Sync run complete: 0 new rows total ===
